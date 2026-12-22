@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="208" height="146" viewBox="0 0 208 146" role="img" aria-label="CT46">
+<rect x=".5" y=".5" width="207" height="145" rx="7.5" fill="#0e0e12" stroke="#3a3a42"/>
+<g transform="scale(.5)">
+<path d="M2 156V16A14 14 0 0 1 16 2H400A14 14 0 0 1 414 16V156Z" fill="#17171c"/><path d="M2 156H414" stroke="#3a3a42" stroke-width="2"/>
+<rect x="76" y="30" width="264" height="96" rx="10" fill="#020204" stroke="#3a3a42" stroke-width="2"/><path d="M76 50H340" stroke="#3a3a42" stroke-width="2"/><g fill="#6e6e78"><circle cx="90" cy="40" r="3"/><circle cx="101" cy="40" r="3"/><circle cx="112" cy="40" r="3"/></g><g stroke-linecap="round" stroke-width="7"><path stroke="#f2f2f7" d="M100 72H176"/><path stroke="#6e6e78" d="M100 88H196"/></g><rect x="97" y="101" width="44" height="13" rx="6.5" fill="#f2f2f7"/><rect x="228" y="64" width="92" height="48" rx="6" fill="#6e6e78"/>
+</g>
+<path d="M182 104L191 95M183 95H191V103" fill="none" stroke="#a0a0a8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<g font-family="'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif" font-size="19" font-weight="600" fill="#f2f2f7"><text x="14" y="106">CT46</text></g>
+</svg>

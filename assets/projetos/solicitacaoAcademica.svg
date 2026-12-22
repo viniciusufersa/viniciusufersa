@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="308" height="240" viewBox="0 0 416 324" role="img" aria-label="Solicitação Acadêmica">
+<rect x="1" y="1" width="414" height="322" rx="15" fill="#0e0e12" stroke="#3a3a42" stroke-width="2"/>
+<path d="M2 156V16A14 14 0 0 1 16 2H400A14 14 0 0 1 414 16V156Z" fill="#17171c"/><path d="M2 156H414" stroke="#3a3a42" stroke-width="2"/>
+<rect x="76" y="30" width="80" height="96" rx="8" fill="#020204" stroke="#3a3a42" stroke-width="2"/><rect x="86" y="42" width="60" height="16" rx="4" fill="#6e6e78"/><rect x="86" y="66" width="60" height="16" rx="4" fill="#6e6e78"/><rect x="86" y="90" width="60" height="16" rx="4" fill="#6e6e78"/><rect x="168" y="30" width="80" height="96" rx="8" fill="#020204" stroke="#3a3a42" stroke-width="2"/><rect x="178" y="42" width="60" height="16" rx="4" fill="#f2f2f7"/><rect x="178" y="66" width="60" height="16" rx="4" fill="#6e6e78"/><rect x="260" y="30" width="80" height="96" rx="8" fill="#020204" stroke="#3a3a42" stroke-width="2"/><rect x="270" y="42" width="60" height="16" rx="4" fill="#6e6e78"/>
+<path d="M378 194L390 182M380 182H390V192" fill="none" stroke="#a0a0a8" stroke-width="2.500" stroke-linecap="round" stroke-linejoin="round"/>
+<g font-family="'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif"><text x="24" y="195" font-size="21" font-weight="600" fill="#f2f2f7">Solicitação Acadêmica</text>
+<text x="24" y="224" font-size="16" fill="#c4c4cc">Protótipo que organiza o fluxo de solicitações</text><text x="24" y="248" font-size="16" fill="#c4c4cc">entre estudantes e setores da universidade.</text>
+<text x="24" y="302" font-size="14.500" fill="#a0a0a8">HTML · CSS · JavaScript</text></g>
+</svg>

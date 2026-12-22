@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="t d">
+<title id="t">Vinícius Araújo</title><desc id="d">Do design de interfaces ao full stack</desc>
+<rect x="1" y="1" width="1198" height="338" rx="20" fill="#020204" stroke="#3a3a42" stroke-width="2"/>
+<g font-family="'DM Sans','Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif" fill="#f2f2f7"><text x="60" y="170" font-size="90" font-weight="700" letter-spacing="-3">Vinícius Araújo</text>
+<text x="64" y="228" font-size="33" fill="#a0a0a8">Do design de interfaces ao full stack</text></g>
+<g transform="translate(4 -10)"><g fill="none" stroke="#3a3a42" stroke-width="2"><rect x="730" y="62" width="300" height="200" rx="14" fill="#0e0e12"/><path d="M730 98H1030M822 98V262"/><rect x="842" y="118" width="168" height="64" rx="8"/><path d="M750 122H802M750 144H790M750 166H798"/></g>
+<g fill="#a0a0a8"><circle cx="750" cy="80" r="4"/><circle cx="766" cy="80" r="4"/><circle cx="782" cy="80" r="4"/></g>
+<rect x="870" y="150" width="266" height="148" rx="14" fill="#020204" stroke="#f2f2f7" stroke-width="2"/>
+<g stroke-width="7" stroke-linecap="round" fill="none"><path stroke="#f2f2f7" d="M896 184H948M920 210H1000M920 236H968M896 262H914"/><path stroke="#a0a0a8" d="M966 184H1056M1018 210H1104M986 236H1064"/></g></g>
+</svg>
